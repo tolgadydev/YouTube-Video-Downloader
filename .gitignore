@@ -1,0 +1,19 @@
+# Sanal ortam
+.venv/
+venv/
+
+# IDE
+.idea/
+.vscode/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# İndirilen medya dosyaları
+*.mp4
+*.mkv
+*.webm
+*.m4a
+*.mp3
+*.part
